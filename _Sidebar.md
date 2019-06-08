@@ -1,7 +1,7 @@
 
 # 跟着阳志平老师学写作
 
-- [Principles：修改原则与练习方法](https://github.com/kiaorahao/awesome_tools/blob/master/20190313_anti_anxiety_revise_notes%200.md)
+- [Principles：修改原则与练习方法](https://github.com/kiaorahao/Apprentice_yzp/wiki/Revise_notes)
 - [Case1：《焦虑时代的反焦虑》](https://github.com/kiaorahao/awesome_tools/wiki/20190313_anti_anxiety_revise_notes.md)
   - [修改点分析](https://github.com/kiaorahao/awesome_tools/commit/741df630d578d5b281204203038fa099bd274026#diff-47cdbe3c2969a48e63edeb5f143e1230)
   - [结构分析](https://github.com/kiaorahao/awesome_tools/blob/master/20190313_anti_anxiety_revise_notes%202.md)
